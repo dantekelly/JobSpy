@@ -1,0 +1,14 @@
+---
+description: Never open PRs on upstream/others without explicit confirmation
+alwaysApply: true
+---
+
+# No PRs on upstream without confirmation
+
+This is Dante's fork of JobSpy (`dantekelly/JobSpy`).
+
+Never open a pull request against `speedyapply/JobSpy` (upstream) or any other
+external repo unless Dante explicitly confirms that destination in the same
+conversation.
+
+Default: PR `dantekelly/JobSpy`. "Create a PR" here means the fork, not upstream.
